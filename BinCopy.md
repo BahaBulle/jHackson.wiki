@@ -10,10 +10,10 @@ Text write on log when executing this action.
 **Todo** - bool (true/false)<br />
 Enabled or not this action.
 
-**From** - number<br />
+**From** - int<br />
 Id of the source memory stream.
 
-**To** - number<br />
+**To** - int<br />
 Id of the destination memory stream.
 
 **Source** - [BufferParameters](BufferParameters)<br />
