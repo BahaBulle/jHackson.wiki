@@ -1,4 +1,4 @@
-Load a file in memory stream.
+Load a binary file in memory stream.
 
 ### Parameters
 **Name** - string<br />
