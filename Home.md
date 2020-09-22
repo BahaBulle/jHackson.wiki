@@ -1,6 +1,6 @@
 # List of actions
 
-**BinCopy** : Copy binary data from stream to another.
+**[BinCopy](BinCopy)** : Copy binary data from stream to another.
 
 **BinLoad** : Load a file in memory stream.
 
