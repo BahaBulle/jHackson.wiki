@@ -13,7 +13,7 @@ Enabled or not this action.
 **Filename** - string<br />
 Full path of the bmp file to load in memory stream.
 
-**To** - number<br />
+**To** - int<br />
 Id of the destination memory stream.
 
 **ImageParameters** - [ImageParameters](ImageParameters)<br />
