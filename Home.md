@@ -2,7 +2,7 @@
 
 **[BinCopy](BinCopy)** : Copy binary data from stream to another.
 
-**BinLoad** : Load a file in memory stream.
+**[BinLoad](BinLoad)** : Load a file in memory stream.
 
 **BmpLoad** : Load a bmp file in memory stream.
 
