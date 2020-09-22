@@ -4,7 +4,7 @@
 
 **[BinLoad](BinLoad)** : Load a file in memory stream.
 
-**BmpLoad** : Load a bmp file in memory stream.
+**[BmpLoad](BmpLoad)** : Load a bmp file in memory stream.
 
 **Group** : Regroup actions in one group.
 
