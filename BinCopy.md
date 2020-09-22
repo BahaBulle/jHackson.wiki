@@ -1,5 +1,3 @@
-## BinCopy
-
 Copy binary data from stream to another.
 
 ### Parameters
