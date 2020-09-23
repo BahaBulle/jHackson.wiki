@@ -1,4 +1,4 @@
-Load a bmp file in memory stream.
+Load a bmp file in a memory stream.
 
 ### Parameters
 **Name** - string<br />
