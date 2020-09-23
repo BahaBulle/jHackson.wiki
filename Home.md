@@ -6,8 +6,6 @@
 
 **[BmpLoad](BmpLoad)** : Load a bmp file in memory stream.
 
-**Group** : Regroup actions in one group.
+**[PngLoad](PngLoad)** : Load a png file in memory stream.
 
-**PngLoad** : Load a png file in memory stream.
-
-**Save** : Save a memory stream in a file.
+**[Save](Save)** : Save a memory stream in a file.
