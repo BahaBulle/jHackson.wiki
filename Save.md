@@ -1,4 +1,4 @@
-Save a memory stream in a binary, BMP or PNG file.
+Save a memory stream in a [FileFormat](FileFormat) file.
 
 ### Parameters
 **Name** - string<br />
