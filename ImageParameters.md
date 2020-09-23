@@ -2,7 +2,7 @@ Informations of the image.
 
 ### Parameters
 **Format** - string<br />
-Format of the image.<br />
+[ImageFormat](ImageFormat) of the image.<br />
 
 **Height** - int<br />
 Height of the image in pixels.
