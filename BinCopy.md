@@ -21,3 +21,19 @@ Informations of the source data.
 
 **Destination** - [BufferParameters](BufferParameters)<br />
 Informations of the destination data.
+
+### Example
+    {
+      "Title": "Get data",
+      "Todo": true,
+      "Name": "BinCopy",
+      "From": 1,
+      "To": 2,
+      "Source": {
+        "AdressStart": 0,
+        "Size": 1000
+      },
+      "Destination": {
+        "AdressStart": 0,
+        "Size": 1000
+    }
