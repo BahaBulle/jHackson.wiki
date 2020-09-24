@@ -18,3 +18,45 @@ Id of the destination memory stream.
 
 **ImageParameters** - [ImageParameters](ImageParameters)<br />
 Informations of the image.
+
+### Example
+    {
+      "Title": "Load a BMP file",
+      "Name": "BmpLoad",
+      "FileName": "BmpLoad.bmp",
+      "To": 1,
+      "Todo": true,
+      "ImageParameters": {
+        "Width": 128,
+        "Height": 96,
+        "Format": "2BPP GB",
+        "TileHeight": 8,
+        "TileWidth": 8,
+        "Palette": [
+          {
+            "Alpha": 255,
+            "Red": 0,
+            "Green": 0,
+            "Blue": 0
+          },
+          {
+            "Alpha": 255,
+            "Red": 8,
+            "Green": 82,
+            "Blue": 66
+          },
+          {
+            "Alpha": 255,
+            "Red": 90,
+            "Green": 140,
+            "Blue": 255
+          },
+          {
+            "Alpha": 255,
+            "Red": 239,
+            "Green": 239,
+            "Blue": 239
+          }
+        ]
+      }
+    }
