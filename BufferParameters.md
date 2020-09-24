@@ -16,7 +16,7 @@ Size of data in the memory stream.<br />
 AdressEnd - AdressStart if not specified.
 
 ### Example
-    {
+    "Source": {
       "AdressStart": 0,
       "AdressEnd": 4096,
       "Size": 4096
