@@ -15,3 +15,12 @@ Full path of the file to load in memory stream.
 
 **To** - int<br />
 Id of the destination memory stream.
+
+### Example
+    {
+      "Title": "Load a file",
+      "Name": "BinLoad",
+      "FileName": "BinLoad.bin",
+      "To": 1,
+      "Todo": true
+    }
