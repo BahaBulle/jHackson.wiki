@@ -24,3 +24,55 @@ Informations of the source data.
 
 **ImageParameters** - [ImageParameters](ImageParameters)<br />
 Informations of the image.
+
+### Examples
+    {
+      "Title": "Save binary file on disk",
+      "Name": "Save",
+      "FileName": "SaveBin.bin",
+      "From": 1,
+      "Format": "Bin",
+      "Todo": false
+    }
+
+    {
+      "Title": "Save BMP file on disk",
+      "Name": "Save",
+      "FileName": "SaveBmp.bmp",
+      "From": 1,
+      "Format": "Bmp",
+      "ImageParameters": {
+        "Width": 128,
+        "Height": 96,
+        "Format": "2BPP GB",
+        "TileHeight": 8,
+        "TileWidth": 8,
+        "Palette": [
+          {
+            "Alpha": 255,
+            "Red": 0,
+            "Green": 0,
+            "Blue": 0
+          },
+          {
+            "Alpha": 255,
+            "Red": 8,
+            "Green": 82,
+            "Blue": 66
+          },
+          {
+            "Alpha": 255,
+            "Red": 90,
+            "Green": 140,
+            "Blue": 255
+          },
+          {
+            "Alpha": 255,
+            "Red": 239,
+            "Green": 239,
+            "Blue": 239
+          }
+        ]
+      },
+      "Todo": true
+    }
