@@ -2,7 +2,11 @@
 
 **[BinCopy](BinCopy)** : Copy binary data from stream to another.
 
+**[BinInsert](BinInsert)** : Insert value in memory stream.
+
 **[BinLoad](BinLoad)** : Load a file in memory stream.
+
+**[BinModify](BinModify)** : Modify value in memory stream.
 
 **[BmpLoad](BmpLoad)** : Load a bmp file in memory stream.
 
